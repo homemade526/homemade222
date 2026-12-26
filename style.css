@@ -29,7 +29,7 @@ body {
 }
 
 /* =========================
-   網站標題
+   網站標題與基本文字
    ========================= */
 
 .bkl_icon {
@@ -46,16 +46,13 @@ body {
 }
 
 .content {
-  font-size: 22px;
+  display: inline;
+  font-size: 24px;
   font-weight: bold;
   color: #6D2212;
-  line-height: 1.8;
-  overflow-wrap: anywhere;
+  line-height: 2;
+  letter-spacing: 0.5px;
 }
-
-/* =========================
-   LINE 連結
-   ========================= */
 
 .b {
   color: #1a76e8;
@@ -71,10 +68,9 @@ body {
   display: inline-block;
   color: white;
   font-size: 35px;
-  margin-left: 0;
   background-color: #e82034;
   border-radius: 5px;
-  box-shadow: 0px 0px 12px rgba(0, 0, 0, 0.5);
+  box-shadow: 0 0 12px rgba(0, 0, 0, 0.5);
   cursor: pointer;
   padding: 10px 15px;
   text-decoration: none;
@@ -91,11 +87,11 @@ body {
   max-width: 100%;
   padding: 25px;
   text-align: left;
-  border: solid 1px #bbb;
+  border: 1px solid #bbb;
   line-height: 1.5;
   margin: 15px 0;
   font-size: 20px;
-  box-shadow: 0px 0px 5px rgba(0, 0, 0, 0.2);
+  box-shadow: 0 0 5px rgba(0, 0, 0, 0.2);
   border-radius: 5px;
   overflow: hidden;
 }
@@ -116,6 +112,13 @@ body {
   max-width: 50%;
 }
 
+.book .name {
+  margin: 0;
+  font-size: 30px;
+  font-weight: 1000;
+  overflow-wrap: anywhere;
+}
+
 .book .author,
 .book .price,
 .book .publish {
@@ -129,16 +132,7 @@ body {
   margin-top: 5px;
 }
 
-.book .name {
-  margin: 0;
-  font-size: 30px;
-  font-weight: 1000;
-  overflow-wrap: anywhere;
-}
-
-/* =========================
-   商品文字顏色
-   ========================= */
+/* 商品文字顏色 */
 
 .book .red {
   font-weight: 900;
@@ -176,7 +170,7 @@ body {
 }
 
 /* =========================
-   簡單模式選項
+   簡單模式
    ========================= */
 
 label {
@@ -186,7 +180,7 @@ label {
   color: #b81218;
   font-weight: 600;
   border-radius: 5px;
-  box-shadow: 0px 0px 12px rgba(0, 0, 0, 0.2);
+  box-shadow: 0 0 12px rgba(0, 0, 0, 0.2);
   padding: 8px;
   max-width: 100%;
 }
@@ -213,8 +207,8 @@ label {
 }
 
 .qrcode {
-  width: 250px !important;
-  height: 250px !important;
+  width: 250px;
+  height: 250px;
   max-width: 100%;
   object-fit: contain;
   display: block;
@@ -251,10 +245,6 @@ label {
     padding: 10px;
   }
 
-  #app {
-    width: 100%;
-  }
-
   .bkl_icon {
     width: 55px;
     height: 55px;
@@ -266,8 +256,9 @@ label {
   }
 
   .content {
-    font-size: 15px;
-    line-height: 1.8;
+    font-size: 18px;
+    line-height: 2;
+    letter-spacing: 0;
   }
 
   .b {
@@ -284,10 +275,9 @@ label {
     line-height: 1.6;
   }
 
-  /* 商品改成上下排列 */
+  /* 商品上下排列 */
 
   .book {
-    width: 100%;
     padding: 12px;
     margin: 12px 0;
   }
@@ -298,7 +288,6 @@ label {
     max-width: 100%;
     height: auto;
     max-height: 350px;
-    object-fit: contain;
     margin: 0 auto 15px;
   }
 
@@ -317,24 +306,20 @@ label {
   .book .price,
   .book .publish {
     font-size: 16px;
-    line-height: 1.8;
   }
 
-  /* QR Code 手機版 */
+  /* QR Code */
 
   .qrcode-area {
     width: 100%;
     max-width: 290px;
     margin: 18px 0;
     padding: 12px;
-    text-align: left;
   }
 
   .qrcode {
-    width: 230px !important;
-    height: 230px !important;
-    max-width: 100%;
-    margin: 0;
+    width: 230px;
+    height: 230px;
   }
 
   .qrcode-title {
@@ -344,11 +329,10 @@ label {
   .qrcode-note {
     font-size: 12px;
   }
-
 }
 
 /* =========================
-   更小的手機螢幕
+   小尺寸手機
    ========================= */
 
 @media screen and (max-width: 380px) {
@@ -362,15 +346,12 @@ label {
   }
 
   .content {
-    font-size: 14px;
+    font-size: 17px;
+    line-height: 1.9;
   }
 
   .b {
     font-size: 15px;
-  }
-
-  .qrcode-area {
-    max-width: 100%;
   }
 
 }
