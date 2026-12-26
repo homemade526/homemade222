@@ -54,6 +54,15 @@ body {
   letter-spacing: 0.5px;
 }
 
+.note {
+  display: inline;
+  font-size: 20px;
+  font-weight: bold;
+  color: #a13d28;
+  line-height: 2;
+  letter-spacing: 0.5px;
+}
+
 .b {
   color: #1a76e8;
   font-size: 25px;
