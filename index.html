@@ -13,40 +13,49 @@
   <link rel="stylesheet" href="./style.css">
 
   <style>
+       
     /* Instagram QR Code 區塊 */
     .qrcode-area {
-      text-align: center;
-      margin: 25px auto;
-      padding: 20px;
+      text-align: left;
+      margin: 20px 0 20px 0;
+      padding: 15px;
       background: #fff8f5;
       border-radius: 15px;
-      max-width: 320px;
+      width: 300px;
+      max-width: 100%;
     }
-
+    
+    /* 標題 */
     .qrcode-title {
       color: #805b45;
-      font-size: 18px;
+      font-size: 17px;
       font-weight: bold;
-      margin-bottom: 12px;
+      margin-bottom: 15px;
+      text-align: left;
     }
-
+    
+    /* QR Code 放大 */
     .qrcode {
-      width: 180px;
-      height: 180px;
+      width: 250px !important;
+      height: 250px !important;
       object-fit: contain;
+      display: block;
+      margin: 0;
       background: white;
       padding: 8px;
       border-radius: 12px;
       border: 1px solid #eee;
     }
-
+    
+    /* 說明文字 */
     .qrcode-note {
       color: #999;
       font-size: 13px;
       margin-top: 12px;
-      margin-bottom: 0;
+      text-align: left;
     }
-
+    
+    /* Instagram 按鈕 */
     .instagram-link {
       display: inline-block;
       margin-top: 10px;
@@ -58,9 +67,7 @@
       font-size: 14px;
     }
 
-    .instagram-link:hover {
-      opacity: 0.8;
-    }
+
   </style>
 </head>
 
